@@ -4,7 +4,7 @@ Standalone RTSP/HLS Virtual Camera for iOS 14.0+
 
 **Version:** 71.1.0  
 **Status:** ✅ Production Ready  
-**Security Level:** 🟢 Good (8/:10)
+**Security Level:** 🟢 Good (8/:10
 
 ---
 
